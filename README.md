@@ -22,3 +22,9 @@ python Deteccao_Fiduciais.py
 ## Limitações da versão inicial (V1.0)
 
 A seleção é manual, não automática. As dimensões configuradas são 260 × 95 mm. A conversão de pixels para milímetros é aproximada e não representa coordenadas físicas calibradas quando há rotação, margens ou perspectiva. O código não corrige perspectiva nem realiza calibração óptica.
+
+## Download
+
+**[Baixar código-fonte completo (ZIP)](https://github.com/telmo-antoni/DETEC-O-DE-FIDUCUIAS/archive/refs/heads/main.zip)**
+
+Este projeto é uma aplicação de visão computacional; não possui circuito elétrico próprio. Utilize imagens de PCBs que você esteja autorizado a compartilhar.
